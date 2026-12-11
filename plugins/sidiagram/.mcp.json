@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "sidiagram": {
+      "type": "http",
+      "url": "https://sidiagram.jinom.ai/mcp",
+      "headers": { "Authorization": "Bearer ${SIDIAGRAM_API_KEY}" }
+    }
+  }
+}

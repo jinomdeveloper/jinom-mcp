@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "corntext": {
+      "type": "http",
+      "url": "https://corntext.dedyeska.com/api/mcp",
+      "headers": { "Authorization": "Bearer ${CORNTEXT_API_KEY}" }
+    }
+  }
+}

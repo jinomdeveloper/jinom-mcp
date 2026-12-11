@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "jinom-finance": { "type": "http", "url": "https://finance.jinom.net/mcp/finance" }
+  }
+}

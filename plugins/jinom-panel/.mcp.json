@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "jinom-panel": { "type": "http", "url": "https://panel.jinom.net/mcp" }
+  }
+}

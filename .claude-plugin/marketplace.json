@@ -1,0 +1,14 @@
+{
+  "name": "jinom-mcp",
+  "description": "MCP Jinom: Panel, Finance, Corntext, CornChat, monday, draw.io, Sidiagram",
+  "owner": { "name": "Rupadana" },
+  "plugins": [
+    { "name": "jinom-panel", "source": "./plugins/jinom-panel", "description": "Reseller, pelanggan, revenue, tagihan, request fitur" },
+    { "name": "corntext", "source": "./plugins/corntext", "description": "Dokumen, siklus, peran, KB, kanal Corntext" },
+    { "name": "cornchat", "source": "./plugins/cornchat", "description": "Chat dan diskusi lewat pintu CornChat" },
+    { "name": "monday", "source": "./plugins/monday", "description": "Board, item, kolom monday.com" },
+    { "name": "jinom-finance", "source": "./plugins/jinom-finance", "description": "Tool MCP Jinom Finance" },
+    { "name": "drawio", "source": "./plugins/drawio", "description": "Diagram draw.io" },
+    { "name": "sidiagram", "source": "./plugins/sidiagram", "description": "Diagram DBML dan drawing Excalidraw" }
+  ]
+}
